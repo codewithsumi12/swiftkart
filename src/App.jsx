@@ -120,7 +120,9 @@ function Dashboard() {
           >
             Refresh
           </button>
-          <CrashDemo />
+          <ErrorBoundary>
+            <CrashDemo />
+          </ErrorBoundary>
         </div>
       </header>
 
